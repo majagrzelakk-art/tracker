@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title> </title>
+</head>
+<body>
+
+<form action="https://formspree.io/f/xkoobdga method="POST" id="f">
+  <input type="hidden" name="info" value="WEJSCIE NA STRONE">
+  <input type="hidden" name="czas" id="czas">
+</form>
+
+<script>
+  document.getElementById("czas").value = new Date().toISOString();
+  document.getElementById("f").submit();
+</script>
+
+</body>
+</html>
